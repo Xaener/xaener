@@ -40,6 +40,3 @@ in Linux, networking and automation.
 
 [![Studying](https://skillicons.dev/icons?i=redhat,linux,py,ansible,docker,bash,git,github)](https://skillicons.dev)
 
-
----
-🚧 *Projects and labs coming soon. Watch this space!*
